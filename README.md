@@ -16,7 +16,7 @@ A classification project built with **Python and Scikit-learn**. It trains and e
 ├── iris_confusion_matrix.png  # Output of Part C
 ├── requirements.txt
 └── report/
-    └── report.pdf             # Full project report
+    └── Beesan_1230819_AI_Project2.pdf   # Full project report
 ```
 
 ## Parts
@@ -55,7 +55,7 @@ Part C test-set metrics: precision 100%, recall 100%, F1-score 100%.
 
 > **Note:** In Parts A and B the PlayTennis dataset is very small (14 rows), so the models are evaluated on the same data they were trained on. These accuracies describe how well each model fits the data, not how well it generalizes. Part C uses a proper train/test split.
 
-The full methodology, discussion and interpretation are in the [project report](report/report.pdf).
+The full methodology, discussion and interpretation are in the [project report](report/Beesan_1230819_AI_Project2.pdf).
 
 ## Getting Started
 
